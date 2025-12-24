@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Full page */
+.page {
+    height: 100vh;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fad0c4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Player card */
+.player {
+    width: 300px;
+    padding: 22px;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 25px 40px rgba(0,0,0,0.25);
+    animation: pop 0.6s ease;
+}
+
+@keyframes pop {
+    from {
+        transform: scale(0.9);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h3 {
+    font-size: 15px;
+    color: #5a2d2d;
+}
+
+/* Icons */
+.icon {
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+    border-radius: 50%;
+    padding: 7px 10px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.icon:hover {
+    transform: scale(1.2);
+}
+
+/* Album */
+.album {
+    margin: 22px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.album img {
+    width: 140px;
+    height: 140px;
+    border-radius: 14px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+    transition: transform 0.5s;
+}
+
+.album img:hover {
+    transform: rotate(3deg) scale(1.05);
+}
+
+/* Song */
+.song {
+    text-align: center;
+}
+
+.song h2 {
+    font-size: 20px;
+    color: #3b1f1f;
+}
+
+.song p {
+    font-size: 13px;
+    color: #6b3f3f;
+}
+
+/* Progress */
+.progress {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 18px 0;
+}
+
+.progress span {
+    font-size: 11px;
+    color: #5a2d2d;
+}
+.progress input {
+    flex: 1;
+    accent-color: #ff758c;
+}
+
+
+/* Controls */
+.controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Buttons */
+.controls button {
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.controls .small {
+    background: linear-gradient(135deg, #fad0c4, #ff9a9e);
+    padding: 10px;
+    font-size: 14px;
+}
+
+.controls .small:hover {
+    transform: translateY(-3px); 
+    box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+}
+
+/* Play button */
+.controls .play {
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+    padding: 15px;
+    font-size: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+.controls .play:hover {
+    transform: scale(1.15);
+}
+
